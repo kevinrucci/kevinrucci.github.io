@@ -32332,6 +32332,8 @@ width: unset;
           function menu(){
             if(document.querySelector('.sitebar'))return;
             var n=document.createElement('nav');n.className='sitebar';n.innerHTML=bar;document.body.prepend(n);
+            // Added at the end because paged.js also uses the print rules on screen
+            var e=document.createElement('style');e.textContent='@media print{.sitebar{display:none}body{padding-top:0!important}}';document.head.append(e);
           }
           if(plain)root.classList.add('plain');
           var c=window.PagedConfig=window.PagedConfig||{},before=c.before,after=c.after,css,html;
@@ -32420,7 +32422,6 @@ h1,h2,h3{text-transform:none}
 .sitebar a.home{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:800;padding:0;background:none}
 .sitebar img{width:40px;height:40px}
 @media screen{body{padding-top:74px}}
-@media print{.sitebar{display:none}body{padding-top:0}}
 
 .plain{font-size:19px}
 .plain body{width:auto;max-width:760px;margin:0 auto;padding:84px 18px 40px;background:#fff}

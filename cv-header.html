@@ -7,6 +7,8 @@
   function menu(){
     if(document.querySelector('.sitebar'))return;
     var n=document.createElement('nav');n.className='sitebar';n.innerHTML=bar;document.body.prepend(n);
+    // Added at the end because paged.js also uses the print rules on screen
+    var e=document.createElement('style');e.textContent='@media print{.sitebar{display:none}body{padding-top:0!important}}';document.head.append(e);
   }
   if(plain)root.classList.add('plain');
   var c=window.PagedConfig=window.PagedConfig||{},before=c.before,after=c.after,css,html;

@@ -127,7 +127,7 @@ img{display:block;max-width:100%}
 
 .cards .big{grid-column:span 3;flex-direction:row}
 .cards .big img{width:46%;height:auto;flex:none}
-.cards .big>div{padding:14px 12px 0}
+.cards .big>div{padding:14px 28px 0}
 .cards .big h3{font-size:28px;font-weight:800}
 
 /* Data */

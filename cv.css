@@ -68,7 +68,6 @@ h1,h2,h3{text-transform:none}
 .sitebar a.home{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:800;padding:0;background:none}
 .sitebar img{width:40px;height:40px}
 @media screen{body{padding-top:74px}}
-@media print{.sitebar{display:none}body{padding-top:0}}
 
 /* Phones: one flowing column in place of A4 sheets */
 .plain{font-size:19px}
