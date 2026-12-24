@@ -157,7 +157,9 @@ img{display:block;max-width:100%}
 
 /* Footer */
 footer{background:#15304d;color:#fff;padding-block:48px 28px}
-footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px 48px}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:20px 48px}
+.inst{text-align:right}
+.inst b{display:inline-block;font-size:24px;font-weight:800;line-height:1.15;margin:8px 0 14px}
 footer h2{color:#fff}
 footer a{color:#8fe0e7}
 .mail{font-size:23px;font-weight:700;overflow-wrap:anywhere}
@@ -194,12 +196,14 @@ footer a{color:#8fe0e7}
   .cards .big img{width:100%}
   .cards .big>div{padding:0 20px}
   .cards .big h3{font-size:23px}
-  .hello,.topic,footer .wrap{grid-template-columns:1fr}
+  .hello,.topic{grid-template-columns:1fr}
   .topic:nth-child(even) .pic{order:0}
   .drops{grid-template-columns:repeat(2,1fr)}
   .drops img{max-width:140px}
   .drops li:last-child{grid-column:span 2}
   .head svg{display:none}
+  footer .wrap{grid-template-columns:1fr;gap:14px;text-align:center}
+  .inst{text-align:center}
 }
 @media(max-width:600px){
   .cards,.sets,.skills,.credits{grid-template-columns:1fr}
