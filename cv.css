@@ -67,15 +67,27 @@ h1,h2,h3{text-transform:none}
 .sitebar a.here{background:#ffd966;color:#1d3f63}
 .sitebar a.home{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:800;padding:0;background:none}
 .sitebar img{width:40px;height:40px}
+.sitebar button{display:none;width:48px;height:48px;padding:0;background:none;border:0;border-radius:12px;color:#fff;cursor:pointer}
+.sitebar button i,.sitebar button i:before,.sitebar button i:after{content:"";display:block;width:26px;height:3px;border-radius:3px;background:#fff;margin:auto;transition:transform .2s}
+.sitebar button i{position:relative}
+.sitebar button i:before,.sitebar button i:after{position:absolute;left:0;top:0}
+.sitebar button i:before{transform:translateY(-8px)}
+.sitebar button i:after{transform:translateY(8px)}
+.sitebar.open button i{background:none}
+.sitebar.open button i:before{transform:rotate(45deg)}
+.sitebar.open button i:after{transform:rotate(-45deg)}
 @media screen{body{padding-top:74px}}
 
 /* Phones: one flowing column in place of A4 sheets */
 .plain{font-size:19px}
 .plain body{width:auto;max-width:760px;margin:0 auto;padding:84px 18px 40px;background:#fff}
 .plain .sitebar{position:sticky;margin:-84px -18px 24px}
-.plain .sitebar div{min-height:0;padding:10px 14px}
-.plain .sitebar a{padding:5px 10px;font-size:17px}
-.plain .sitebar a.home{padding:0;font-size:20px;flex-basis:100%}
+.plain .sitebar div{min-height:64px;padding:8px 18px;flex-wrap:nowrap}
+.plain .sitebar button{display:block}
+.plain .sitebar span{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:2px;padding:8px 18px 18px;background:#1d3f63;box-shadow:0 14px 20px rgba(10,25,42,.25)}
+.plain .sitebar.open span{display:flex}
+.plain .sitebar a{padding:12px 16px;font-size:20px}
+.plain .sitebar a.home{padding:0;font-size:22px}
 .plain .sitebar img{width:30px;height:30px}
 .plain #main,.plain .aside{float:none;position:static;width:auto;padding:0;font-size:1rem;height:auto}
 .plain .aside{background:#fdf2e0;border-radius:20px;padding:22px;margin-bottom:28px}

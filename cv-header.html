@@ -3,13 +3,19 @@
 // Menu of the website on the CV page. On phones the CV flows in one column instead of A4 sheets.
 (function(){
   var root=document.documentElement,plain=window.innerWidth<830;
-  var bar='<div><a class="home" href="index.html"><img src="img/logo.svg" alt="">Kevin Alen Rucci</a><span><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="data.html">Data</a><a class="here" href="cv.html" aria-current="page">CV</a><a href="kevin-rucci-cv.pdf">PDF</a></span></div>';
+  var bar='<div><a class="home" href="index.html"><img src="img/logo.svg" alt="">Kevin Alen Rucci</a><button type="button" aria-expanded="false" aria-label="Menu"><i></i></button><span><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="data.html">Data</a><a class="here" href="cv.html" aria-current="page">CV</a><a href="kevin-rucci-cv.pdf">PDF</a></span></div>';
   function menu(){
     if(document.querySelector('.sitebar'))return;
     var n=document.createElement('nav');n.className='sitebar';
     // Set here because paged.js takes the fixed position out of the styles
     if(!root.classList.contains('plain'))n.style.cssText='position:fixed;top:0;left:0;right:0';
     n.innerHTML=bar;document.body.prepend(n);
+    // Three-line button that opens the menu on phones
+    var b=n.querySelector('button');
+    function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+    b.addEventListener('click',function(){set(!n.classList.contains('open'))});
+    document.addEventListener('click',function(e){if(!e.target.closest('.sitebar'))set(false)});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){set(false);b.focus()}});
     // Added at the end because paged.js also uses the print rules on screen
     var e=document.createElement('style');e.textContent='@media print{.sitebar{display:none}body{padding-top:0!important}}';document.head.append(e);
   }
