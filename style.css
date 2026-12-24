@@ -156,18 +156,20 @@ img{display:block;max-width:100%}
 .credits p{margin:0}
 
 /* Footer */
-footer{background:#15304d;color:#fff;padding-block:48px}
+footer{background:#15304d;color:#fff;padding-block:48px 28px}
 footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px 48px}
 footer h2{color:#fff}
 footer a{color:#8fe0e7}
 .mail{font-size:23px;font-weight:700;overflow-wrap:anywhere}
-.out{display:grid;grid-template-columns:repeat(8,48px);gap:12px;list-style:none;padding:0;margin:20px 0}
-.out a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#25527f;color:#fff}
-.out a:hover,.out a:focus-visible{background:var(--gold);color:#1d3f63}
-.out svg{width:24px;height:24px}
-.credit{font-size:17px}
+.end{margin:20px max(5vw,18px,calc((100vw - 1140px)/2)) 0;padding-top:24px;border-top:1px solid #33506f;text-align:center;font-size:17px}
+.end p{margin:10px 0 0}
+/* Profile icons, always in one row */
+.out{display:flex;justify-content:center;gap:clamp(0px,1.2vw,14px);list-style:none;padding:0;margin:0}
+.out li{flex:0 1 48px;min-width:0}
+.out a{display:grid;place-items:center;height:48px;border-radius:12px;color:#fff}
+.out a:hover,.out a:focus-visible{color:var(--gold)}
+.out svg{width:28px;height:28px}
 
-@media(max-width:1100px){.out{grid-template-columns:repeat(4,48px)}}
 @media(max-width:1000px){
   .hero>img{width:52%}
   .hero .wrap>*{max-width:34vw}
