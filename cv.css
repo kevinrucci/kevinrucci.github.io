@@ -1,0 +1,87 @@
+/* Look of the CV page. It goes on top of the "resume" style of pagedown. */
+@font-face{font-family:"Alegreya Sans";src:url(fonts/alegreya-sans-400.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Alegreya Sans";src:url(fonts/alegreya-sans-400i.woff2) format("woff2");font-weight:400;font-style:italic}
+@font-face{font-family:"Alegreya Sans";src:url(fonts/alegreya-sans-700.woff2) format("woff2");font-weight:700}
+@font-face{font-family:"Alegreya Sans";src:url(fonts/alegreya-sans-800.woff2) format("woff2");font-weight:800}
+
+@page{size:210mm 297mm;margin:0.55in 0.4in 0.5in 0.25in}
+:root{
+  --page-width:210mm;
+  --margin-right:0.4in;
+  --margin-left:0.25in;
+  --sidebar-width:13.2rem;
+  --sidebar-background-color:#fdf2e0;
+  --date-block-width:0.78in;
+  --decorator-border:2px solid #b9dadd;
+  --decorator-outer-offset-left:-6.5px;
+  --decorator-outer-dim:11px;
+  --viewer-background-color:#e3eaf0;
+  --viewer-shadow-color:#9fb1c2;
+  --viewer-pages-spacing:22px;
+}
+body{font-family:"Alegreya Sans",sans-serif;font-weight:400;color:#2b3f52;hyphens:manual;font-variant-numeric:lining-nums}
+a{color:#0f7480}
+#main{font-size:0.86rem;line-height:1.28}
+h1,h2,h3{text-transform:none}
+#title{margin-bottom:0.12in}
+#title h1{color:#1d3f63;font-weight:800;font-size:2.7rem;line-height:1}
+#title h3{color:#b8452a;font-size:1.12rem;font-weight:700;margin:0.06in 0 0.08in}
+#title p{font-size:0.95rem;margin:0}
+#main h2{color:#1d3f63;font-weight:800;font-size:1.3rem}
+#main h2>i{color:#12808d;font-size:1.05rem;top:3pt}
+.decorator::after{background-color:#e76f51}
+.date{white-space:nowrap;font-size:0.8rem;font-weight:700;color:#12808d}
+.details h3{font-size:0.95rem;color:#1d3f63;line-height:1.15}
+.details h3 a{color:#1d3f63}
+.details header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 0.15in}
+.details header h3{flex:0 0 100%}
+.details .place,.details .location{float:none}
+.details .place{font-size:0.84rem}
+.details .location{font-size:0.82rem;color:#566878}
+.details .location i{color:#e76f51}
+.main-block:not(.concise) .details div{margin:0.05in 0 0.05in 0}
+.main-block:not(.concise) .details div p{margin:0.04in 0 0}
+.main-block.concise .details div:not(.concise){padding:0.01in 0 0.03in}
+#main ul{padding-left:0.12in;margin:0.04in 0 0}
+#main li::before{color:#e76f51;margin-left:-0.1in}
+
+.aside{padding:0.05in 0 0 0.24in;font-size:0.86rem;line-height:1.32}
+.aside h2{color:#1d3f63;font-weight:800;font-size:1.2rem;margin-bottom:0.06in}
+.aside .level2{margin-top:0.26in}
+.aside p{margin:0 0 0.07in}
+.aside .portrait{display:block;width:1.65in;height:1.65in;object-fit:cover;border-radius:50%;border:5px solid #1593a1;margin:0 auto}
+#contact ul,#languages ul{margin:0;padding:0;line-height:1.55;font-weight:400}
+#contact li{overflow-wrap:anywhere;font-size:0.82rem}
+#contact li>i{width:1.1rem;color:#e76f51;text-align:left}
+#skills{line-height:1.3}
+#skills strong,#languages strong{color:#0f7480}
+#languages li{line-height:1.3;margin-bottom:0.05in}
+.lang{color:#566878}
+#disclaimer{position:static;margin-top:0.3in;font-size:0.78rem;text-align:left;color:#566878}
+
+/* Menu of the website */
+.sitebar{position:fixed;top:0;left:0;right:0;z-index:10;background:#1d3f63;box-shadow:0 2px 14px rgba(10,25,42,.25);font-size:18px}
+.sitebar div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 20px;max-width:1176px;margin:0 auto;padding:12px 18px;min-height:72px;box-sizing:border-box}
+.sitebar a{color:#fff;font-weight:700;padding:8px 13px;border-radius:99px}
+.sitebar a:hover{background:#2c557f}
+.sitebar a.here{background:#ffd966;color:#1d3f63}
+.sitebar a.home{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:800;padding:0;background:none}
+.sitebar img{width:40px;height:40px}
+@media screen{body{padding-top:74px}}
+@media print{.sitebar{display:none}body{padding-top:0}}
+
+/* Phones: one flowing column in place of A4 sheets */
+.plain{font-size:19px}
+.plain body{width:auto;max-width:760px;margin:0 auto;padding:84px 18px 40px;background:#fff}
+.plain .sitebar{position:sticky;margin:-84px -18px 24px}
+.plain .sitebar div{min-height:0;padding:10px 14px}
+.plain .sitebar a{padding:5px 10px;font-size:17px}
+.plain .sitebar a.home{padding:0;font-size:20px;flex-basis:100%}
+.plain .sitebar img{width:30px;height:30px}
+.plain #main,.plain .aside{float:none;position:static;width:auto;padding:0;font-size:1rem;height:auto}
+.plain .aside{background:#fdf2e0;border-radius:20px;padding:22px;margin-bottom:28px}
+.plain #title{left:0;margin:0 0 20px}
+.plain #title h1{font-size:2.3rem}
+.plain #contact li{font-size:1rem}
+.plain body{display:flex;flex-direction:column}
+.plain #aside{order:3;margin-top:28px}

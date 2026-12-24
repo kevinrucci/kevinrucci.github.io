@@ -1,0 +1,349 @@
+---
+title: "CV | Kevin Alen Rucci"
+author: Kevin Alen Rucci
+knit: (function(input, ...) { source(file.path(dirname(input), "knit-cv.R")); knit_cv(input) })
+output:
+  pagedown::html_resume:
+    css: ["resume", "cv.css"]
+    self_contained: true
+    includes:
+      in_header: cv-header.html
+---
+
+Aside
+================================================================================
+
+![Portrait of Kevin Alen Rucci](img/cv-portrait.jpg){.portrait}
+<!-- To change the photo, save a square picture as img/cv-portrait.jpg and knit again. -->
+
+Contact {#contact}
+--------------------------------------------------------------------------------
+
+- <i class="fa fa-envelope"></i> [kevin.rucci@mi.unc.edu.ar](mailto:kevin.rucci@mi.unc.edu.ar)
+- <i class="fa fa-id-badge"></i> [ORCID 0000-0002-0940-2423](https://orcid.org/0000-0002-0940-2423)
+- <i class="fa fa-code"></i> [github.com/kevinrucci](https://github.com/kevinrucci)
+- <i class="fa fa-database"></i> [Figshare: data and code](https://figshare.com/authors/Kevin_Rucci/17953463)
+- <i class="fa fa-map-marker-alt"></i> Córdoba, Argentina
+
+Skills {#skills}
+--------------------------------------------------------------------------------
+
+**Statistics in R.** Mixed-effects, Bayesian, survival and multivariate models
+
+**Meta-analysis.** Systematic data extraction, multilevel meta-regression
+
+**Data practice.** Reproducible workflows, open data and code
+
+**Laboratory.** Mosquito rearing, host-choice assays, experimental infection, PCR and RT-PCR, neutralisation tests, cell culture
+
+**Spatial analysis.** Graduate training in mapping, optical, hyperspectral and radar data
+
+**Bioinformatics.** Phylogenetics, phylodynamics, viral genomes
+
+Languages {#languages}
+--------------------------------------------------------------------------------
+
+- **Spanish** <span class="lang">native</span>
+- **English** <span class="lang">advanced, scientific and professional</span>
+- **German** <span class="lang">basic, A2</span>
+
+Disclaimer {#disclaimer}
+--------------------------------------------------------------------------------
+
+Made with the R package [pagedown](https://github.com/rstudio/pagedown). Last updated in December 2026.
+
+
+Main
+================================================================================
+
+Kevin Alen Rucci {#title}
+--------------------------------------------------------------------------------
+
+### Biologist, ecology of mosquitoes and the viruses they carry
+
+I study which animals mosquitoes bite and what that means for viruses such as West Nile and St. Louis encephalitis. My work is mostly quantitative: I use R to analyse ecological, serological and experimental data, from mixed and Bayesian models to a global meta-analysis of 31,270 mosquito blood meals.
+
+
+Research experience {data-icon=mosquito}
+--------------------------------------------------------------------------------
+
+### Postdoctoral Fellow
+
+CONICET, Institute of Virology "Dr. J. M. Vanella", Universidad Nacional de Córdoba
+
+Córdoba, Argentina
+
+now - 2026
+
+- How environment and landscape shape mosquito feeding in the Mar de Ansenuza wetland, with blood meals, host counts, satellite variables and ecological niche models
+
+### Doctoral Fellow
+
+CONICET, Institute of Virology "Dr. J. M. Vanella", Universidad Nacional de Córdoba
+
+Córdoba, Argentina
+
+2026 - 2020
+
+- Built and analysed a global database of *Culex* blood meals (149 publications, 31,270 records) with multilevel meta-regression, and shared the data and code
+- Designed and ran experiments on host choice, fecundity and fertility of *Culex quinquefasciatus* under simulated seasons
+- Studied the exposure of wild birds and bats to St. Louis encephalitis, West Nile and dengue viruses
+- Contributed to vector competence studies of West Nile virus in Argentinean *Culex*
+
+### Visiting doctoral student
+
+University of Pavia, funded by the TNE HerIT4Future mobility programme
+
+Pavia, Italy
+
+Mar 2026 - Sep 2025
+
+- Graduate training in Earth observation
+
+
+Education {data-icon=graduation-cap}
+--------------------------------------------------------------------------------
+
+### PhD in Biological Sciences
+
+Universidad Nacional de Córdoba
+
+Córdoba, Argentina
+
+2026
+
+Graded Outstanding (*Sobresaliente*). Thesis: Behavioural ecology of the feeding pattern of *Culex* mosquitoes as bridge vectors of St. Louis encephalitis and West Nile viruses. Supervisors: Luis Adrián Díaz and Mariana Pueta.
+
+### Licenciatura in Biological Sciences
+
+Universidad Nacional del Sur, five-year degree
+
+Argentina
+
+2018
+
+Final average 9.13/10.
+
+
+Selected publications {data-icon=book-open}
+--------------------------------------------------------------------------------
+
+### [Insight into the blood-feeding patterns of *Culex* mosquitoes: a global comprehensive meta-analysis across spatial and seasonal dimensions](https://doi.org/10.1111/geb.70300)
+
+Global Ecology and Biogeography
+
+N/A
+
+2026
+
+**Rucci KA**, Giayetto O, Obholz G, Diaz A
+
+### [Dual-host choice experiments reveal inconsistent seasonal blood-feeding preference in Argentinean *Culex quinquefasciatus* populations](https://doi.org/10.1111/mve.70097)
+
+Medical and Veterinary Entomology
+
+N/A
+
+2026
+
+**Rucci KA**, Di Cola G, Diaz A
+
+### [Effects of blood meal source and seasonality on reproductive traits of *Culex quinquefasciatus* (Diptera: Culicidae)](https://doi.org/10.7554/eLife.89485)
+
+eLife
+
+N/A
+
+2025
+
+**Rucci KA**, Barco G, Onorato A, Beranek M, Pueta M, Díaz A
+
+### [Serological survey reveals enzootic circulation of St. Louis encephalitis and West Nile viruses in semiarid Monte ecosystem of Argentina](https://doi.org/10.1038/s41598-024-55723-0)
+
+Scientific Reports
+
+N/A
+
+2024
+
+**Rucci KA**, Arias-Builes DL, Visintin AM, Diaz A
+
+### All my publications
+
+[Twelve peer-reviewed articles, eight as first or shared first author, and one book chapter](publications.html)
+
+N/A
+
+2026 - 2020
+
+
+Funding and awards {data-icon=trophy data-concise=true}
+--------------------------------------------------------------------------------
+
+### CONICET Postdoctoral Fellowship
+
+Argentina
+
+N/A
+
+now - 2026
+
+### Travel grant, XIV Argentine Congress of Virology
+
+Argentina
+
+N/A
+
+2026
+
+### Mobility fellowship, TNE HerIT4Future
+
+University of Pavia, Italy
+
+N/A
+
+2026 - 2025
+
+### Ben Barres Spotlight Award, runner-up
+
+eLife, funding for research on mosquito feeding patterns
+
+N/A
+
+2024
+
+### CONICET Doctoral Fellowship
+
+Argentina
+
+N/A
+
+2026 - 2020
+
+### Two research fellowships
+
+Universidad Nacional del Sur, undergraduate and graduate
+
+N/A
+
+2019 - 2017
+
+
+Research projects {data-icon=flask data-concise=true}
+--------------------------------------------------------------------------------
+
+### Wetlands in Argentina as hubs for exchange and emigration of bird-borne arboviruses
+
+Team member. NIH, R01AI183506. PI: L. A. Díaz
+
+N/A
+
+2029 - 2024
+
+### Enzootic coronaviruses in Neotropical bats of the Yungas
+
+Team member. CONICET and DAAD, with Freie Universität Berlin. PIs: L. A. Díaz and M. Veit
+
+N/A
+
+2023 - 2021
+
+
+Training {data-icon=satellite data-concise=true}
+--------------------------------------------------------------------------------
+
+### Earth observation
+
+University of Pavia: hyperspectral data (31 h), optical and radar data (27 h), quantum machine learning (58 h), spaceborne Earth observation (70 h)
+
+N/A
+
+2026 - 2025
+
+### Spatial analysis and risk situations
+
+Instituto Gulich, Argentina
+
+N/A
+
+2026
+
+### Advanced statistical models in R (50 h), and phylogenetic tools for viral genomes (35 h)
+
+Universidad Nacional de Córdoba
+
+N/A
+
+2024 - 2023
+
+### Programming concepts and tools (120 h)
+
+Universidad Nacional del Sur
+
+N/A
+
+2020
+
+
+Conferences {data-icon=comments data-concise=true}
+--------------------------------------------------------------------------------
+
+### Polyspecific immunoglobulin concentrates as a tool to detect population exposure to arboviruses
+
+Poster, XIV Argentine Congress of Virology, Buenos Aires
+
+N/A
+
+2026
+
+### Assessing the feeding patterns of *Culex* mosquitoes and its implications for arbovirus transmission dynamics in Córdoba, Argentina
+
+Poster, ASTMH Annual Meeting, Toronto, Canada
+
+N/A
+
+2025
+
+### Sylvatic circulation of dengue virus in bats from northwestern Argentina
+
+Talk, XLIII Annual Meeting of the Argentine Society of Virology, Córdoba
+
+N/A
+
+2023
+
+
+Service and outreach {data-icon=users data-concise=true}
+--------------------------------------------------------------------------------
+
+### Organising committee, XIV Regional Workshop on Mosquitoes
+
+Córdoba, 2027
+
+N/A
+
+now - 2026
+
+### Reviewer, *PLoS Neglected Tropical Diseases*
+
+Peer review
+
+N/A
+
+2026
+
+### Organiser, webinar "Emerging Perspectives in Vector Ecology"
+
+International webinar supported by eLife
+
+N/A
+
+2025
+
+### Continuous Outreach Programme
+
+Institute of Virology, Universidad Nacional de Córdoba
+
+N/A
+
+now - 2021

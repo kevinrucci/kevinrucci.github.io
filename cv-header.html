@@ -1,0 +1,29 @@
+<meta name="description" content="Curriculum vitae of Kevin Alen Rucci, biologist who studies Culex mosquitoes and the viruses they carry.">
+<script>
+// Menu of the website on the CV page. On phones the CV flows in one column instead of A4 sheets.
+(function(){
+  var root=document.documentElement,plain=window.innerWidth<830;
+  var bar='<div><a class="home" href="index.html"><img src="img/logo.svg" alt="">Kevin Alen Rucci</a><span><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="data.html">Data</a><a class="here" href="cv.html" aria-current="page">CV</a><a href="kevin-rucci-cv.pdf">PDF</a></span></div>';
+  function menu(){
+    if(document.querySelector('.sitebar'))return;
+    var n=document.createElement('nav');n.className='sitebar';n.innerHTML=bar;document.body.prepend(n);
+  }
+  if(plain)root.classList.add('plain');
+  var c=window.PagedConfig=window.PagedConfig||{},before=c.before,after=c.after,css,html;
+  c.auto=!plain;
+  c.before=async function(){
+    css=[].map.call(document.querySelectorAll('style'),function(e){return e.textContent});
+    html=document.body.innerHTML;
+    if(before)await before();
+  };
+  c.after=function(flow){menu();if(after)after(flow)};
+  // If the sheets are not ready after 12 seconds, show the simple version
+  if(!plain)setTimeout(function(){
+    if(document.querySelector('.pagedjs_page')||!html)return;
+    root.classList.add('plain');
+    document.body.innerHTML=html;
+    css.forEach(function(t){var e=document.createElement('style');e.textContent=t;document.head.append(e)});
+    menu();
+  },12000);
+})();
+</script>

@@ -1,37 +1,11 @@
-## Welcome to GitHub Pages
+# Website of Kevin Alen Rucci
 
-You can use the [editor on GitHub](https://github.com/kevinrucci/kevinrucci.github.io/edit/main/README.md) to maintain and preview the content for your website in Markdown files.
+https://kevinrucci.github.io
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+- `index.html`, `research.html`, `publications.html`, `data.html`, `credits.html`: the pages. Edit the text directly.
+- `style.css`: look of the pages. The colours are at the top.
+- `cv.Rmd`: source of the CV. Open it in RStudio, change the text and press **Knit** to make `cv.html` again. It needs the packages `rmarkdown` and `pagedown`. Its look is in `cv.css`.
+- `kevin-rucci-cv.pdf`: CV to download. Replace the file and keep the name.
+- `img`: pictures. Credits and licences are in `credits.html`.
 
-### Markdown
-
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
-
-```markdown
-Syntax highlighted code block
-
-# Header 1
-## Header 2
-### Header 3
-
-- Bulleted
-- List
-
-1. Numbered
-2. List
-
-**Bold** and _Italic_ and `Code` text
-
-[Link](url) and ![Image](src)
-```
-
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
-
-### Jekyll Themes
-
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/kevinrucci/kevinrucci.github.io/settings/pages). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://docs.github.com/categories/github-pages-basics/) or [contact support](https://support.github.com/contact) and we’ll help you sort it out.
+To add a paper: in `publications.html`, copy one `<article>` block, paste it first in its group, change the text and add its picture (800 x 500 pixels) to `img`.
