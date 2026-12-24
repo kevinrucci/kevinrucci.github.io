@@ -84,3 +84,5 @@ h1,h2,h3{text-transform:none}
 .plain #contact li{font-size:1rem}
 .plain body{display:flex;flex-direction:column}
 .plain #aside{order:3;margin-top:28px}
+.plain #main h2{max-width:calc(100% - 1.05in)}
+.plain #title{max-width:100%}
